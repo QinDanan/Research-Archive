@@ -9,6 +9,7 @@ export interface Work {
   authors: string[];
   date: string;
   field: Localized;
+  discipline?: Localized;
   summary: Localized;
   abstract: Localized;
   keywords: string[];

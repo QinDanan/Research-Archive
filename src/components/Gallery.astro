@@ -1,22 +1,25 @@
 ---
 import Icon from './Icon.astro';
-import { coverPath, pagePath, platformLinks, platforms, works, type Language } from '../archive';
+import { coverPath, pagePath, platformLinks, works, type Language } from '../archive';
 
 const { language } = Astro.props as { language: Language };
 const zh = language === 'zh';
-const available = platforms.filter((platform) => works.some((work) => work.links[platform]));
+const cards = works.map((work) => ({ work, discipline: work.discipline ?? work.field }));
+const disciplines = [...new Map(cards.map(({ discipline }) => [discipline.en, discipline])).values()]
+  .sort((a, b) => a[language].localeCompare(b[language], language));
 ---
 <main id="main-content" class="wrap home">
   <section class="home-intro">
     <h1>{zh ? '学术成果' : 'Research Archive'}</h1>
-    <p>{zh ? '武昌首义学院' : 'Wuchang Shouyi University'}</p>
   </section>
 
   <section class="collection" aria-label={zh ? '成果目录' : 'Research collection'}>
     <div class="collection-toolbar" id="collection-toolbar" hidden>
-      <nav class="filters" aria-label={zh ? '按平台筛选' : 'Filter by platform'}>
-        <button type="button" data-platform="" aria-pressed="true">{zh ? '全部' : 'All works'}</button>
-        {available.map((platform) => <button type="button" data-platform={platform} aria-pressed="false">{platform}</button>)}
+      <nav class="filters" aria-label={zh ? '按研究领域筛选' : 'Filter by research field'}>
+        <button type="button" data-discipline="" aria-pressed="true">{zh ? '全部' : 'All works'}</button>
+        {disciplines.map((discipline) => (
+          <button type="button" data-discipline={discipline.en} aria-pressed="false">{discipline[language]}</button>
+        ))}
       </nav>
       <div class="search-field">
         <Icon name="search" />
@@ -28,10 +31,10 @@ const available = platforms.filter((platform) => works.some((work) => work.links
     <p class="sr-only" id="results-status" role="status"></p>
     <p id="no-results" class="no-results" hidden>{zh ? '没有匹配的成果。' : 'No matching works.'}</p>
     <div class="gallery" id="work-gallery">
-      {works.map((work, index) => (
-        <article class="work-card" data-platforms={Object.keys(work.links).join(' ')} data-search={[
-          ...Object.values(work.title), ...Object.values(work.field), ...Object.values(work.summary),
-          ...work.authors, ...work.keywords, ...Object.keys(work.links), work.doi,
+      {cards.map(({ work, discipline }, index) => (
+        <article class="work-card" data-discipline={discipline.en} data-search={[
+          ...Object.values(work.title), ...Object.values(work.field), ...Object.values(discipline),
+          ...Object.values(work.summary), ...work.authors, ...work.keywords, ...Object.keys(work.links), work.doi,
         ].join(' ')}>
           <a class="card-link" href={pagePath(language, work)}>
             <div class="card-image" style={`--cover-ratio: ${work.coverRatio}`}>
@@ -68,9 +71,9 @@ const available = platforms.filter((platform) => works.some((work) => work.links
     const indexedCards = cards.map((card) => ({
       card,
       text: normalize(card.dataset.search ?? ''),
-      platforms: (card.dataset.platforms ?? '').split(' '),
+      discipline: card.dataset.discipline,
     }));
-    let platform = '';
+    let discipline = '';
     let frame = 0;
 
     const layout = () => {
@@ -90,7 +93,7 @@ const available = platforms.filter((platform) => works.some((work) => work.links
       const terms = query.split(/\s+/).filter(Boolean);
       let count = 0;
       for (const entry of indexedCards) {
-        const matches = (!platform || entry.platforms.includes(platform)) && terms.every((term) => entry.text.includes(term));
+        const matches = (!discipline || entry.discipline === discipline) && terms.every((term) => entry.text.includes(term));
         entry.card.hidden = !matches;
         if (matches) count++;
       }
@@ -112,7 +115,7 @@ const available = platforms.filter((platform) => works.some((work) => work.links
     });
     for (const filter of filters) {
       filter.addEventListener('click', () => {
-        platform = filter.dataset.platform ?? '';
+        discipline = filter.dataset.discipline ?? '';
         filters.forEach((button) => button.setAttribute('aria-pressed', String(button === filter)));
         update();
       });

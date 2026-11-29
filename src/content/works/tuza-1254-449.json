@@ -16,6 +16,7 @@
     "en": "Extremal graph theory",
     "zh": "极值图论"
   },
+  "discipline": { "en": "Graph theory", "zh": "图论" },
   "summary": {
     "en": "For every finite simple graph, the triangle cover number is at most 1254/449 times the triangle packing number.",
     "zh": "任意有限简单图的三角形边覆盖数至多为三角形边打包数的 1254/449 倍。"

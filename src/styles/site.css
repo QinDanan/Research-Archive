@@ -103,10 +103,6 @@ img { display: block; max-width: 100%; }
 
 .home-intro {
   padding-block: clamp(56px, 9vw, 122px) clamp(38px, 6vw, 71px);
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 22px;
 }
 .home-intro h1 {
   font-family: var(--serif);
@@ -118,15 +114,6 @@ img { display: block; max-width: 100%; }
   text-wrap: balance;
 }
 :lang(zh-Hans) .home-intro h1 { letter-spacing: -.045em; }
-.home-intro p {
-  margin: 0 0 .22rem;
-  color: var(--muted);
-  font-size: .925rem;
-  line-height: 1.5;
-  min-width: 13ch;
-  text-align: right;
-  text-wrap: balance;
-}
 
 .collection { border-top: 1px solid var(--strong-rule); }
 .collection-toolbar {
@@ -403,9 +390,8 @@ a.badge:hover { text-decoration: underline; }
 
 @media (max-width: 719px) {
   .site-header__inner { min-height: 61px; }
-  .home-intro { display: block; padding-block: 51px 34px; }
+  .home-intro { padding-block: 51px 34px; }
   .home-intro h1 { text-wrap: wrap; }
-  .home-intro p { margin-top: 15px; text-align: left; }
   .collection-toolbar { align-items: stretch; flex-direction: column-reverse; gap: 10px; padding-block: 14px 19px; }
   .search-field { width: 100%; }
   .gallery { grid-template-columns: minmax(0, 1fr); gap: 18px; }

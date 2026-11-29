@@ -7,6 +7,7 @@
   "authors": ["Sen Cao"],
   "date": "2026-11-28",
   "field": { "en": "Ramsey theory", "zh": "拉姆齐理论" },
+  "discipline": { "en": "Graph theory", "zh": "图论" },
   "summary": {
     "en": "A cyclic three-coloring of K₃₁₃ gives R(3, 3, 16) ≥ 314 and the four-color consequence R(3, 3, 3, 17) ≥ 1253.",
     "zh": "构造完全图 K₃₁₃ 的循环三染色，得到 R(3, 3, 16) ≥ 314 及四色下界 R(3, 3, 3, 17) ≥ 1253。"
