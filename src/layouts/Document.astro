@@ -1,0 +1,87 @@
+---
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/manrope';
+import '../styles/site.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import { absoluteUrl, coverPath, languageTag, pagePath, pdfPath, platformLinks, withBase, type Language, type Work } from '../archive';
+
+interface Props { language: Language; work?: Work }
+const { language, work } = Astro.props;
+const site = Astro.site!;
+const zh = language === 'zh';
+const name = zh ? '学术成果' : 'Research Archive';
+const owner = zh ? '曹森' : 'Sen Cao';
+const title = work ? `${work.title[language]} | ${owner}` : `${name} | ${owner}`;
+const description = work?.summary[language] ?? (zh ? '曹森的学术论文与预印本。' : 'Research papers and preprints by Sen Cao.');
+const canonical = absoluteUrl(pagePath(language, work), site);
+const enUrl = absoluteUrl(pagePath('en', work), site);
+const zhUrl = absoluteUrl(pagePath('zh', work), site);
+const localPdf = work && !work.pdf ? absoluteUrl(pdfPath(work), site) : undefined;
+const schema = work ? {
+  '@context': 'https://schema.org',
+  '@type': 'ScholarlyArticle',
+  '@id': enUrl + '#paper',
+  url: canonical,
+  name: work.title.en,
+  headline: work.title[language],
+  abstract: work.abstract[language],
+  inLanguage: languageTag(language),
+  datePublished: work.date,
+  author: work.authors.map((name) => ({ '@type': 'Person', name })),
+  image: absoluteUrl(coverPath(work), site),
+  keywords: work.keywords,
+  ...(work.doi && { identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: work.doi } }),
+  sameAs: platformLinks(work).map(({ url }) => url),
+  encoding: { '@type': 'MediaObject', contentUrl: absoluteUrl(pdfPath(work), site), encodingFormat: 'application/pdf' },
+} : {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name,
+  url: canonical,
+  inLanguage: languageTag(language),
+  author: { '@type': 'Person', name: 'Sen Cao' },
+};
+---
+<!doctype html>
+<html lang={languageTag(language)}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" href={withBase('assets/favicon.png')} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="zh-Hans" href={zhUrl} />
+    <link rel="alternate" hreflang="x-default" href={enUrl} />
+    <meta property="og:title" content={work?.title[language] ?? title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content={name} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content={work ? 'article' : 'website'} />
+    {work && <meta property="og:image" content={absoluteUrl(coverPath(work), site)} />}
+    {work && language === 'en' && <>
+      <meta name="citation_title" content={work.title.en} />
+      {work.authors.map((author) => <meta name="citation_author" content={author} />)}
+      <meta name="citation_publication_date" content={work.date.replaceAll('-', '/')} />
+      {work.doi && <meta name="citation_doi" content={work.doi} />}
+      {localPdf && <meta name="citation_pdf_url" content={localPdf} />}
+    </>}
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replaceAll('<', '\\u003c')}></script>
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('archive-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">{zh ? '跳到正文' : 'Skip to content'}</a>
+    <SiteHeader language={language} work={work} />
+    <slot />
+    <footer class="wrap site-footer">
+      <a href={pagePath(language)}>{owner}</a>
+      <a href="https://github.com/QinDanan">GitHub</a>
+    </footer>
+  </body>
+</html>

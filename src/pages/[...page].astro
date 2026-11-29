@@ -1,0 +1,26 @@
+---
+import Gallery from '../components/Gallery.astro';
+import Paper from '../components/Paper.astro';
+import Document from '../layouts/Document.astro';
+import { languages, works, type Language, type Work } from '../archive';
+
+interface Props { language: Language; work?: Work }
+
+export function getStaticPaths() {
+  return languages.flatMap((language) => {
+    const prefix = language === 'zh' ? 'zh/' : '';
+    return [
+      { params: { page: language === 'zh' ? 'zh' : undefined }, props: { language } },
+      ...works.map((work) => ({
+        params: { page: `${prefix}works/${work.slug}` },
+        props: { language, work },
+      })),
+    ];
+  });
+}
+
+const { language, work } = Astro.props;
+---
+<Document language={language} work={work}>
+  {work ? <Paper language={language} work={work} /> : <Gallery language={language} />}
+</Document>

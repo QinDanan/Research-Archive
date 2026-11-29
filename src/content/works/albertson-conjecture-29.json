@@ -1,0 +1,40 @@
+{
+  "slug": "albertson-conjecture-29",
+  "title": {
+    "en": "Albertson’s Conjecture for Chromatic Numbers at Most 29",
+    "zh": "色数不超过 29 时的 Albertson 猜想"
+  },
+  "authors": [
+    "Sen Cao",
+    "Sanjit Singh Mehat"
+  ],
+  "date": "2026-09-04",
+  "field": {
+    "en": "Graph theory",
+    "zh": "图论"
+  },
+  "summary": {
+    "en": "A proof of the crossing-number conjecture through chromatic number 29, using critical graphs, essential immersions, and matching arguments.",
+    "zh": "利用临界图、本质浸入和匹配论证，证明色数不超过 29 时的交叉数猜想。"
+  },
+  "abstract": {
+    "en": "Albertson’s conjecture asserts that every finite simple graph G with χ(G) ≥ r satisfies cr(G) ≥ cr(Kᵣ). Building on Cranston’s verification for r ≤ 24 and his reduction of r ∈ {25, 26} to three residual orders, we eliminate those residual cases and then prove the cases r = 27, 28, 29.\n\nThe first structural ingredient is a Kempe-chain construction: if a k-critical graph has a vertex of degree k − 1, then it contains a branch-clean essential immersion of Kₖ. Essential immersions are crossing-monotone, so a critical counterexample must have minimum degree at least k. For r = 27, this one-unit degree gain, Gallai’s join structure, critical-graph edge bounds, and induced-subgraph averaging close every possible order. For r = 28 and r = 29, the remaining near-2r orders are converted to dense complements. Stehlík’s coloring theorem makes the odd-order complements factor-critical; a clique-partition obstruction yields an anti-tight matching property; and Tutte barriers, Hall-type expansion, and deficit bookkeeping eliminate the final cases. At order 58 for r = 29, Rabern’s coloring inequality handles the regular case, while the last degree-deficit-two case is reduced to two disjoint triangles and a finite barrier analysis.",
+    "zh": "Albertson 猜想断言，任何色数至少为 r 的有限简单图，其交叉数都不小于完全图 Kᵣ 的交叉数。本文在 Cranston 已验证至 24 并约化 25、26 两种情形的基础上，补全至 29 的剩余情形。证明用 Kempe 链构造含 r − 1 度顶点的临界图的本质浸入，并通过稠密补图、匹配障碍、Tutte 障碍和有限障碍分析处理剩余情形。"
+  },
+  "keywords": [
+    "Albertson's conjecture",
+    "crossing numbers",
+    "chromatic number",
+    "critical graphs",
+    "essential immersion",
+    "交叉数",
+    "染色数"
+  ],
+  "doi": "10.48550/arXiv.2609.04771",
+  "pdf": "https://arxiv.org/pdf/2609.04771",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/2609.04771"
+  },
+  "cover": "albertson.webp",
+  "coverRatio": 1.62
+}

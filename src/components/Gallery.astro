@@ -1,0 +1,126 @@
+---
+import Icon from './Icon.astro';
+import { coverPath, pagePath, platformLinks, platforms, works, type Language } from '../archive';
+
+const { language } = Astro.props as { language: Language };
+const zh = language === 'zh';
+const available = platforms.filter((platform) => works.some((work) => work.links[platform]));
+---
+<main id="main-content" class="wrap home">
+  <section class="home-intro">
+    <h1>{zh ? '学术成果' : 'Research Archive'}</h1>
+    <p>{zh ? '武昌首义学院' : 'Wuchang Shouyi University'}</p>
+  </section>
+
+  <section class="collection" aria-label={zh ? '成果目录' : 'Research collection'}>
+    <div class="collection-toolbar" id="collection-toolbar" hidden>
+      <nav class="filters" aria-label={zh ? '按平台筛选' : 'Filter by platform'}>
+        <button type="button" data-platform="" aria-pressed="true">{zh ? '全部' : 'All works'}</button>
+        {available.map((platform) => <button type="button" data-platform={platform} aria-pressed="false">{platform}</button>)}
+      </nav>
+      <div class="search-field">
+        <Icon name="search" />
+        <label for="work-search">{zh ? '搜索' : 'Search'}</label>
+        <input id="work-search" type="search" autocomplete="off" spellcheck="false" aria-label={zh ? '搜索论文' : 'Search works'} />
+        <button type="button" id="clear-search" aria-label={zh ? '清除搜索' : 'Clear search'} hidden><Icon name="close" /></button>
+      </div>
+    </div>
+    <p class="sr-only" id="results-status" role="status"></p>
+    <p id="no-results" class="no-results" hidden>{zh ? '没有匹配的成果。' : 'No matching works.'}</p>
+    <div class="gallery" id="work-gallery">
+      {works.map((work, index) => (
+        <article class="work-card" data-platforms={Object.keys(work.links).join(' ')} data-search={[
+          ...Object.values(work.title), ...Object.values(work.field), ...Object.values(work.summary),
+          ...work.authors, ...work.keywords, ...Object.keys(work.links), work.doi,
+        ].join(' ')}>
+          <a class="card-link" href={pagePath(language, work)}>
+            <div class="card-image" style={`--cover-ratio: ${work.coverRatio}`}>
+              <img src={coverPath(work)} width="1200" height="760" alt="" decoding="async" loading={index < 2 ? 'eager' : 'lazy'} />
+            </div>
+            <div class="card-inner">
+              <p class="card-field">{work.field[language]}</p>
+              <h2>{(work.cardTitle ?? work.title)[language]}</h2>
+              <p class="card-summary">{work.summary[language]}</p>
+              <ul class="badges" aria-label={zh ? '公开平台' : 'Public platforms'}>
+                {platformLinks(work).map(({ platform }) => (
+                  <li class:list={['badge', `badge--${platform.toLowerCase()}`]}>{platform}</li>
+                ))}
+              </ul>
+            </div>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+</main>
+<script>
+  const toolbar = document.querySelector<HTMLElement>('#collection-toolbar');
+  const gallery = document.querySelector<HTMLElement>('#work-gallery');
+  const search = document.querySelector<HTMLInputElement>('#work-search');
+  const clear = document.querySelector<HTMLButtonElement>('#clear-search');
+  const empty = document.querySelector<HTMLElement>('#no-results');
+  const status = document.querySelector<HTMLElement>('#results-status');
+  const filters = Array.from(document.querySelectorAll<HTMLButtonElement>('.filters button'));
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('.work-card'));
+  const normalize = (text: string) => text.toLowerCase().normalize('NFKC').replace(/[’‘']/g, '').trim();
+
+  if (toolbar && gallery && search && clear && empty && status) {
+    const indexedCards = cards.map((card) => ({
+      card,
+      text: normalize(card.dataset.search ?? ''),
+      platforms: (card.dataset.platforms ?? '').split(' '),
+    }));
+    let platform = '';
+    let frame = 0;
+
+    const layout = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (getComputedStyle(gallery).gridAutoRows !== '1px') return;
+        const heights = cards.map((card) => card.hidden ? 0 : card.firstElementChild!.getBoundingClientRect().height);
+        cards.forEach((card, index) => {
+          const span = heights[index] ? `span ${Math.ceil(heights[index]) + 24}` : '';
+          if (card.style.gridRowEnd !== span) card.style.gridRowEnd = span;
+        });
+      });
+    };
+
+    const update = () => {
+      const query = normalize(search.value);
+      const terms = query.split(/\s+/).filter(Boolean);
+      let count = 0;
+      for (const entry of indexedCards) {
+        const matches = (!platform || entry.platforms.includes(platform)) && terms.every((term) => entry.text.includes(term));
+        entry.card.hidden = !matches;
+        if (matches) count++;
+      }
+      clear.hidden = !search.value;
+      empty.hidden = count !== 0;
+      status.textContent = document.documentElement.lang.startsWith('zh')
+        ? `找到 ${count} 项成果`
+        : `${count} ${count === 1 ? 'work' : 'works'} found`;
+      layout();
+    };
+
+    toolbar.hidden = false;
+    gallery.dataset.masonry = '';
+    search.addEventListener('input', update);
+    clear.addEventListener('click', () => {
+      search.value = '';
+      update();
+      search.focus();
+    });
+    for (const filter of filters) {
+      filter.addEventListener('click', () => {
+        platform = filter.dataset.platform ?? '';
+        filters.forEach((button) => button.setAttribute('aria-pressed', String(button === filter)));
+        update();
+      });
+    }
+
+    const observer = new ResizeObserver(layout);
+    for (const card of cards) observer.observe(card.firstElementChild!);
+    window.addEventListener('resize', layout);
+    layout();
+  }
+</script>

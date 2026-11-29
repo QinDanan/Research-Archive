@@ -1,25 +1,23 @@
 # Research Archive
 
-A personal archive of research, discoveries, and scholarly achievements across disciplines.
+Research papers and preprints by Sen Cao.
 
-## Local development
+## Development
 
-Requires Node.js and npm.
+Requires Node.js 22.23.4 or later.
 
 ```sh
-npm install
+npm ci
 npm run dev
+npm run check
 ```
 
-Open http://localhost:3000.
+## Research records
 
-Copy `.env.example` to `.env` and configure the administrator credentials and Firebase settings if using Google sign-in. Keep local configuration and archive data private.
+Each record lives in `src/content/works/<slug>.json`. Add its cover to `public/assets/`. Store an authorized local paper at `public/works/<slug>/paper.pdf`, or set the record's `pdf` field to the public PDF address. The platform tags and links come from its `links` fields.
 
-## Features
+Keep the slug stable when updating an existing record. The catalog, individual pages and sitemap are built from the records.
 
-- Searchable research gallery and individual research pages
-- English and Chinese interfaces, light and dark themes
-- Citation export, metadata, and machine-readable indexes
-- Curator tools for managing research records
+## Deployment
 
-The initial gallery contains demonstration records. Replace them with actual research records before public deployment. The server requires a persistent data directory for production; authentication and public data handling should be reviewed before deployment.
+Set the repository's Pages source to **GitHub Actions**. Updates to `main` build, check and publish the static site. Set `ARCHIVE_SITE` and `ARCHIVE_BASE` in the build environment when changing the public address.

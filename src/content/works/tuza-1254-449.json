@@ -1,0 +1,42 @@
+{
+  "slug": "tuza-1254-449",
+  "title": {
+    "en": "A 1254/449 Universal Upper Bound for Tuza’s Conjecture via Blue-Edge Conflict Dichotomy and Surviving-Triangle Opposite-Edge Elimination",
+    "zh": "Tuza 猜想的 1254/449 普适上界"
+  },
+  "cardTitle": {
+    "en": "A 1254/449 Universal Upper Bound for Tuza’s Conjecture",
+    "zh": "Tuza 猜想的 1254/449 普适上界"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-11-28",
+  "field": {
+    "en": "Extremal graph theory",
+    "zh": "极值图论"
+  },
+  "summary": {
+    "en": "For every finite simple graph, the triangle cover number is at most 1254/449 times the triangle packing number.",
+    "zh": "任意有限简单图的三角形边覆盖数至多为三角形边打包数的 1254/449 倍。"
+  },
+  "abstract": {
+    "en": "For a finite simple graph G, let ν(G) be the maximum number of pairwise edge-disjoint triangles and τ(G) the minimum number of edges intersecting every triangle. Tuza conjectured in 1981 that τ(G) ≤ 2ν(G). Following Haxell’s 66/23 bound, work by Yi, Wang, and Hughes lowered the universal upper bound to 165/59 and then to 81/29.\n\nThis paper proves τ(G) ≤ (1254/449)ν(G) for every finite simple graph G. The argument introduces a 5ν(F)/2 − u/2 bound for full one-red-two-blue triangle families and a blue-edge conflict degree dichotomy, a three-for-two exchange eliminating uncovered opposite edges in the book cover of the residual graph, and an exact 3/8 opposite-edge probability bound in a random-bipartition transversal paired with a maximum packing.",
+    "zh": "令 ν(G) 为有限简单图 G 中两两边不交的三角形的最大数目，τ(G) 为与每个三角形均相交的最小边集大小。Tuza 猜想断言 τ(G) ≤ 2ν(G)。本文证明 τ(G) ≤ (1254/449)ν(G)，改进文中列出的 165/59 和 81/29 两个上界。证明使用三种工具：一红两蓝三角形族的蓝边冲突度二分法、消除剩余图书覆盖中未被覆盖的对边的三换二操作，以及随机二划分横截中的 3/8 对边概率界。"
+  },
+  "keywords": [
+    "Tuza's conjecture",
+    "Erdős problem 167",
+    "triangle packing",
+    "triangle cover",
+    "triangle transversal",
+    "三角形覆盖"
+  ],
+  "doi": "10.5281/zenodo.24633227",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24633227",
+    "GitHub": "https://github.com/QinDanan/tuza-conjecture-1254-449"
+  },
+  "cover": "tuza.webp",
+  "coverRatio": 1.88
+}

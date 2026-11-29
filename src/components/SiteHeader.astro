@@ -1,0 +1,49 @@
+---
+import Icon from './Icon.astro';
+import { languageTag, pagePath, type Language, type Work } from '../archive';
+
+interface Props { language: Language; work?: Work }
+const { language, work } = Astro.props;
+const zh = language === 'zh';
+---
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href={pagePath(language)}>
+      <Icon name="mark" />
+      <span>{zh ? '曹森' : 'Sen Cao'}</span>
+    </a>
+    <div class="site-tools">
+      <nav class="languages" aria-label={zh ? '语言' : 'Language'}>
+        <a href={pagePath('en', work)} hreflang={languageTag('en')} lang="en" aria-current={!zh ? 'page' : undefined}>EN</a>
+        <a href={pagePath('zh', work)} hreflang={languageTag('zh')} lang="zh-Hans" aria-current={zh ? 'page' : undefined}>中文</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label={zh ? '深色模式' : 'Dark mode'} aria-pressed="false" hidden>
+        <Icon name="moon" class="theme-icon-moon" />
+        <Icon name="sun" class="theme-icon-sun" />
+      </button>
+    </div>
+  </div>
+</header>
+<script>
+  const control = document.querySelector<HTMLButtonElement>('#theme-toggle');
+  if (control) {
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const root = document.documentElement;
+
+    const setState = () => {
+      const dark = root.dataset.theme === 'dark' ||
+        (!root.dataset.theme && prefersDark.matches);
+      control.setAttribute('aria-pressed', String(dark));
+    };
+
+    setState();
+    control.hidden = false;
+    prefersDark.addEventListener('change', setState);
+    control.addEventListener('click', () => {
+      const mode = control.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+      root.dataset.theme = mode;
+      try { localStorage.setItem('archive-theme', mode); } catch {}
+      setState();
+    });
+  }
+</script>

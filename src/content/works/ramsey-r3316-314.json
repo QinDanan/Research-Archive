@@ -1,0 +1,26 @@
+{
+  "slug": "ramsey-r3316-314",
+  "title": {
+    "en": "A New Lower Bound R(3, 3, 16) ≥ 314 via Cubic Cyclotomy",
+    "zh": "利用三次分圆构造证明 R(3, 3, 16) ≥ 314"
+  },
+  "authors": ["Sen Cao"],
+  "date": "2026-11-28",
+  "field": { "en": "Ramsey theory", "zh": "拉姆齐理论" },
+  "summary": {
+    "en": "A cyclic three-coloring of K₃₁₃ gives R(3, 3, 16) ≥ 314 and the four-color consequence R(3, 3, 3, 17) ≥ 1253.",
+    "zh": "构造完全图 K₃₁₃ 的循环三染色，得到 R(3, 3, 16) ≥ 314 及四色下界 R(3, 3, 3, 17) ≥ 1253。"
+  },
+  "abstract": {
+    "en": "We construct an explicit cyclic 3-edge-coloring of the complete graph K₃₁₃ avoiding monochromatic copies of K₃ in the first two colors and K₁₆ in the third color, establishing R(3, 3, 16) ≥ 314. This improves by 21 upon the previously implied lower bound 293 and by 23 upon the explicit entry 291 in Radziszowski’s dynamic survey. Applying the same 4R − 3 construction to our bound yields R(3, 3, 3, 17) ≥ 1253. The construction assigns the cubic non-residues of 𝔽₃₁₃* to the third color and partitions the cubic residue subgroup into two symmetric sum-free subsets. Of the 45 primes p ≡ 1 (mod 6) below 500, exactly 16 admit such a bipartition, with p = 313 the largest. The partition and triangle-free conditions are checked by a standalone Python script, and the third color’s clique number of 15 is certified by two exact maximum-clique algorithms.",
+    "zh": "构造完全图 K₃₁₃ 的显式循环三边染色，使前两种颜色没有单色 K₃，第三种颜色没有单色 K₁₆，从而证明 R(3, 3, 16) ≥ 314。该下界较既有构造推得的 293 提高 21，较 Radziszowski 动态综述的显式条目 291 提高 23。应用相同的 4R − 3 构造可得 R(3, 3, 3, 17) ≥ 1253。构造将三次非剩余赋予第三种颜色，并将三次剩余子群分为两个对称无和集。在小于 500 且模 6 余 1 的 45 个素数中，恰有 16 个允许这种二划分，313 是其中最大的素数。划分与无三角形条件由独立脚本验证，第三种颜色的团数 15 由两种精确最大团算法认证。"
+  },
+  "keywords": ["Ramsey numbers", "cyclic coloring", "cubic cyclotomy", "cubic residues", "R(3,3,16)", "多色拉姆齐数", "三次剩余"],
+  "doi": "10.5281/zenodo.24631717",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24631717",
+    "GitHub": "https://github.com/QinDanan/ramsey-r3316-314"
+  },
+  "cover": "ramsey.webp",
+  "coverRatio": 1.61
+}
