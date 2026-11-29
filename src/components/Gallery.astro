@@ -10,7 +10,11 @@ const disciplines = [...new Map(cards.map(({ discipline }) => [discipline.en, di
 ---
 <main id="main-content" class="wrap home">
   <section class="home-intro">
-    <h1>{zh ? '学术成果' : 'Research Archive'}</h1>
+    <h1>{zh ? '曹森' : 'Sen Cao'}</h1>
+    <p class="home-intro__location">{zh ? '本科在读 · 武汉' : 'Undergraduate student in Wuhan'}</p>
+    <p class="home-intro__description">{zh
+      ? '这里收录我的学术成果，分享理论探索与实验进展。部分工作使用了 AI 辅助。'
+      : 'Here I share my research results and updates on theoretical and experimental work. I use AI as a research aid on some projects.'}</p>
   </section>
 
   <section class="collection" aria-label={zh ? '成果目录' : 'Research collection'}>

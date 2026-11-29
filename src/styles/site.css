@@ -61,6 +61,8 @@ img { display: block; max-width: 100%; }
 
 .site-header { border-bottom: 1px solid var(--rule); }
 .site-header__inner {
+  width: min(100% - clamp(36px, 9vw, 112px), 1280px);
+  margin-inline: auto;
   min-height: 72px;
   display: flex;
   align-items: center;
@@ -103,7 +105,7 @@ img { display: block; max-width: 100%; }
 .theme-toggle[aria-pressed='true'] .theme-icon-sun { display: block; }
 
 .home-intro {
-  padding-block: clamp(56px, 9vw, 122px) clamp(38px, 6vw, 71px);
+  padding-block: clamp(50px, 7.2vw, 104px) clamp(36px, 5vw, 64px);
 }
 .home-intro h1 {
   font-family: var(--serif);
@@ -115,6 +117,20 @@ img { display: block; max-width: 100%; }
   text-wrap: balance;
 }
 :lang(zh-Hans) .home-intro h1 { letter-spacing: -.045em; }
+.home-intro__location {
+  margin: clamp(18px, 2vw, 28px) 0 0;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.home-intro__description {
+  max-inline-size: 36rem;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.65;
+}
 
 .collection { border-top: 1px solid var(--strong-rule); }
 .collection-toolbar {
