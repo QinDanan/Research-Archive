@@ -8,6 +8,8 @@ const content = 'src/content/works';
 const origin = new URL(config.site).origin;
 const base = (config.base ?? '').replace(/\/$/, '');
 const address = (path) => origin + base + '/' + path;
+const revision = process.env.GITHUB_SHA?.slice(0, 12);
+const languageHref = (route) => base + '/' + route + (revision ? '?v=' + revision : '');
 const load = (path) => readFile(join(assets, path), 'utf8');
 const filenames = (await readdir(content)).filter((filename) => filename.endsWith('.json'));
 const works = await Promise.all(filenames.map(async (filename) => {
@@ -24,11 +26,14 @@ assert.equal((sitemap.match(/<loc>/g) ?? []).length, (works.length + 1) * 2);
 
 for (const prefix of ['', 'zh/']) {
   const homepage = await load(prefix + 'index.html');
+  const other = prefix ? '' : 'zh/';
+  assert(homepage.includes(`<a href="${languageHref(other)}" hreflang=`));
   assert(homepage.includes('<link rel="canonical" href="' + address(prefix) + '"'));
   for (const work of works) {
     const route = prefix + 'works/' + work.slug + '/';
     const pdf = base + '/works/' + work.slug + '/paper.pdf';
     const page = await load(route + 'index.html');
+    assert(page.includes(`<a href="${languageHref(other + 'works/' + work.slug + '/')}" hreflang=`));
     assert(homepage.includes('href="' + base + '/' + route + '"'), `Catalog link missing: ${route}`);
     assert(homepage.includes('src="' + base + '/assets/' + work.cover + '"'));
     assert(page.includes('<link rel="canonical" href="' + address(route) + '"'));

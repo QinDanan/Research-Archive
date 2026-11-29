@@ -6,7 +6,7 @@ const { language } = Astro.props as { language: Language };
 const zh = language === 'zh';
 const cards = works.map((work) => ({ work, discipline: work.discipline ?? work.field }));
 const disciplines = [...new Map(cards.map(({ discipline }) => [discipline.en, discipline])).values()]
-  .sort((a, b) => a[language].localeCompare(b[language], language));
+  .sort((a, b) => a.en.localeCompare(b.en, 'en'));
 ---
 <main id="main-content" class="wrap home">
   <section class="home-intro">

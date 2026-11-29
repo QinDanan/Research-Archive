@@ -5,6 +5,12 @@ import { languageTag, pagePath, type Language, type Work } from '../archive';
 interface Props { language: Language; work?: Work }
 const { language, work } = Astro.props;
 const zh = language === 'zh';
+const revision = process.env.GITHUB_SHA?.slice(0, 12);
+
+const languageHref = (target: Language) => {
+  const path = pagePath(target, work);
+  return target !== language && revision ? `${path}?v=${revision}` : path;
+};
 ---
 <header class="site-header">
   <div class="wrap site-header__inner">
@@ -14,8 +20,8 @@ const zh = language === 'zh';
     </a>
     <div class="site-tools">
       <nav class="languages" aria-label={zh ? '语言' : 'Language'}>
-        <a href={pagePath('en', work)} hreflang={languageTag('en')} lang="en" aria-current={!zh ? 'page' : undefined}>EN</a>
-        <a href={pagePath('zh', work)} hreflang={languageTag('zh')} lang="zh-Hans" aria-current={zh ? 'page' : undefined}>中文</a>
+        <a href={languageHref('en')} hreflang={languageTag('en')} lang="en" aria-current={!zh ? 'page' : undefined}>EN</a>
+        <a href={languageHref('zh')} hreflang={languageTag('zh')} lang="zh-Hans" aria-current={zh ? 'page' : undefined}>中文</a>
       </nav>
       <button type="button" id="theme-toggle" class="theme-toggle" aria-label={zh ? '深色模式' : 'Dark mode'} aria-pressed="false" hidden>
         <Icon name="moon" class="theme-icon-moon" />
