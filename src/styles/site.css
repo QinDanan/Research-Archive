@@ -288,6 +288,8 @@ img { display: block; max-width: 100%; }
 .badge--github { --badge-paper: light-dark(#e7e5f2, #38334b); --badge-ink: light-dark(#4e426b, #ddd0fb); }
 .badge--arxiv { --badge-paper: light-dark(#f5e0d8, #4d3029); --badge-ink: light-dark(#8c3d28, #ffc6b3); }
 .badge--hal { --badge-paper: light-dark(#dae9f4, #213846); --badge-ink: light-dark(#295977, #b7dff7); }
+.badge--hexagon { --badge-paper: light-dark(#eadff2, #412e4b); --badge-ink: light-dark(#66437a, #ebcaf5); }
+.badge--submission { --badge-paper: var(--accent-soft); --badge-ink: var(--accent); gap: 4px; }
 a.badge:hover { text-decoration: underline; }
 
 .site-footer {
@@ -346,7 +348,7 @@ a.badge:hover { text-decoration: underline; }
   line-height: 1.35;
   font-size: .925rem;
 }
-.paper-byline span { color: var(--ink); font-weight: 760; }
+.paper-byline span:not(.badge) { color: var(--ink); font-weight: 760; }
 .paper-byline time { white-space: nowrap; }
 .paper-cover {
   background: var(--accent-soft);

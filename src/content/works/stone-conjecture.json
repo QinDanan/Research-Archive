@@ -1,0 +1,25 @@
+{
+  "slug": "stone-conjecture",
+  "title": {
+    "en": "On Stone’s Conjecture for Fully Semimonotone Q₀-Matrices: Signed Hamiltonian Cycles, Support Restrictions, and the Bound m(A) ≤ n − 3",
+    "zh": "完全半单调 Q₀ 矩阵的 Stone 猜想：带符号哈密顿圈、支撑限制与 m(A) ≤ n − 3"
+  },
+  "cardTitle": { "en": "Stone’s Conjecture Through Order Six", "zh": "六阶及以下的 Stone 猜想" },
+  "authors": ["Sen Cao"],
+  "date": "2026-11-28",
+  "field": { "en": "Linear complementarity", "zh": "线性互补问题" },
+  "discipline": { "en": "Matrix analysis", "zh": "矩阵分析" },
+  "summary": {
+    "en": "A proof through order six and a structural bound on minimal negative principal minors in arbitrary-order counterexamples.",
+    "zh": "给出六阶及以下的证明，并对任意阶潜在反例的最小负主子式建立新的结构界。"
+  },
+  "abstract": {
+    "en": "Stone’s conjecture asks whether every fully semimonotone Q₀-matrix belongs to P₀. This manuscript characterizes the smallest negative principal submatrix of a putative counterexample, after principal pivot transforms and suitable normalization, as a signed directed Hamiltonian cycle. A support restriction yields the bound 4 ≤ m(A) ≤ n − 3 on the least order of such a minor. The bound proves Stone’s conjecture for matrices of order at most six.",
+    "zh": "Stone 猜想询问完全半单调的 Q₀ 矩阵是否必属于 P₀。本文通过主元变换与适当归一化，将潜在反例中的最小负主子矩阵刻画为带符号的有向哈密顿圈，并利用支撑限制得到最小负主子式的阶数界 4 ≤ m(A) ≤ n − 3。由此推出六阶及以下的 Stone 猜想。"
+  },
+  "keywords": ["Stone conjecture", "semimonotone matrices", "principal pivot transform", "linear complementarity", "signed Hamiltonian cycle"],
+  "submittedTo": "arXiv",
+  "links": {},
+  "cover": "stone.webp",
+  "coverRatio": 1.7
+}

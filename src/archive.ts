@@ -1,6 +1,6 @@
 export type Language = 'en' | 'zh';
 export type Localized = Record<Language, string>;
-export type Platform = 'Zenodo' | 'HAL' | 'arXiv' | 'GitHub';
+export type Platform = 'Zenodo' | 'HAL' | 'arXiv' | 'Hexagon' | 'GitHub';
 
 export interface Work {
   slug: string;
@@ -15,13 +15,14 @@ export interface Work {
   keywords: string[];
   doi?: string;
   pdf?: string;
+  submittedTo?: string;
   links: Partial<Record<Platform, string>>;
   cover: string;
   coverRatio: number;
 }
 
 export const languages: Language[] = ['en', 'zh'];
-export const platforms: Platform[] = ['Zenodo', 'HAL', 'arXiv', 'GitHub'];
+export const platforms: Platform[] = ['Zenodo', 'HAL', 'arXiv', 'Hexagon', 'GitHub'];
 
 export const works = Object.values(
   import.meta.glob<Work>('./content/works/*.json', { eager: true, import: 'default' }),
@@ -40,6 +41,8 @@ export const platformLinks = (work: Work) =>
     const url = work.links[platform];
     return url ? [{ platform, url }] : [];
   });
+export const submissionLabel = (venue: string, language: Language) =>
+  language === 'zh' ? `已提交 ${venue}` : `Submitted to ${venue}`;
 export const languageTag = (language: Language) => language === 'zh' ? 'zh-Hans' : 'en';
 
 export function formatDate(date: string, language: Language) {

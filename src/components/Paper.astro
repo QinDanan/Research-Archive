@@ -1,11 +1,12 @@
 ---
 import Icon from './Icon.astro';
-import { coverPath, formatDate, pagePath, pdfPath, platformLinks, type Language, type Work } from '../archive';
+import { coverPath, formatDate, pagePath, pdfPath, platformLinks, submissionLabel, type Language, type Work } from '../archive';
 
 interface Props { language: Language; work: Work }
 const { language, work } = Astro.props;
 const zh = language === 'zh';
 const pdf = pdfPath(work);
+const links = platformLinks(work);
 ---
 <main id="main-content" class="wrap detail">
   <nav class="paper-nav" aria-label={zh ? '成果目录' : 'Research navigation'}>
@@ -18,7 +19,9 @@ const pdf = pdfPath(work);
         <h1>{work.title[language]}</h1>
         <p class="paper-byline">
           <span>{work.authors.join(zh ? '、' : ', ')}</span>
-          <time datetime={work.date}>{formatDate(work.date, language)}</time>
+          {work.submittedTo
+            ? <span class="badge badge--submission">{submissionLabel(work.submittedTo, language)} · <time datetime={work.date}>{formatDate(work.date, language)}</time></span>
+            : <time datetime={work.date}>{formatDate(work.date, language)}</time>}
         </p>
         <a class="pdf-link" href={pdf}><Icon name="pdf" />{zh ? '阅读论文 PDF' : 'Read paper PDF'}</a>
       </div>
@@ -29,10 +32,10 @@ const pdf = pdfPath(work);
         <h2 id="abstract-heading">{zh ? '摘要' : 'Abstract'}</h2>
         {work.abstract[language].split('\n\n').map((paragraph) => <p>{paragraph}</p>)}
       </section>
-      <aside class="paper-links" aria-labelledby="links-heading">
+      {(links.length > 0 || work.doi) && <aside class="paper-links" aria-labelledby="links-heading">
         <h2 id="links-heading">{zh ? '公开链接' : 'Public links'}</h2>
         <ul>
-          {platformLinks(work).map(({ platform, url }) => (
+          {links.map(({ platform, url }) => (
             <li><a class:list={['badge', `badge--${platform.toLowerCase()}`]} href={url}>{platform}</a></li>
           ))}
         </ul>
@@ -40,7 +43,7 @@ const pdf = pdfPath(work);
           <dt>DOI</dt>
           <dd><a href={`https://doi.org/${work.doi}`}>{work.doi}</a></dd>
         </dl>}
-      </aside>
+      </aside>}
     </div>
     {!work.pdf && <section class="paper-reader" aria-labelledby="paper-heading">
       <h2 id="paper-heading">{zh ? '论文' : 'Paper'}</h2>

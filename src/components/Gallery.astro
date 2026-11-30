@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import HomeIntro from './HomeIntro.astro';
-import { coverPath, pagePath, platformLinks, works, type Language } from '../archive';
+import { coverPath, pagePath, platformLinks, submissionLabel, works, type Language } from '../archive';
 
 const { language } = Astro.props as { language: Language };
 const zh = language === 'zh';
@@ -45,7 +45,7 @@ const disciplines = [...new Map(cards.map(({ discipline }) => [discipline.en, di
       {cards.map(({ work, discipline }, index) => (
         <article class="work-card" data-discipline={discipline.en} data-search={[
           ...Object.values(work.title), ...Object.values(work.field), ...Object.values(discipline),
-          ...Object.values(work.summary), ...work.authors, ...work.keywords, ...Object.keys(work.links), work.doi,
+          ...Object.values(work.summary), ...work.authors, ...work.keywords, ...Object.keys(work.links), work.submittedTo, work.doi,
         ].join(' ')}>
           <a class="card-link" href={pagePath(language, work)}>
             <div class="card-image" style={`--cover-ratio: ${work.coverRatio}`}>
@@ -55,7 +55,8 @@ const disciplines = [...new Map(cards.map(({ discipline }) => [discipline.en, di
               <p class="card-field">{work.field[language]}</p>
               <h2>{(work.cardTitle ?? work.title)[language]}</h2>
               <p class="card-summary">{work.summary[language]}</p>
-              <ul class="badges" aria-label={zh ? '公开平台' : 'Public platforms'}>
+              <ul class="badges" aria-label={zh ? '论文状态与平台' : 'Paper status and platforms'}>
+                {work.submittedTo && <li class="badge badge--submission">{submissionLabel(work.submittedTo, language)}</li>}
                 {platformLinks(work).map(({ platform }) => (
                   <li class:list={['badge', `badge--${platform.toLowerCase()}`]}>{platform}</li>
                 ))}

@@ -1,0 +1,23 @@
+{
+  "slug": "kourovka-15-30",
+  "title": {
+    "en": "Every Finite Abelian p-Group Is the Schur Multiplier of a 2-Generated Metabelian Nonabelian Finite p-Group",
+    "zh": "每个有限阿贝尔 p 群都是某个二生成亚阿贝尔非阿贝尔有限 p 群的 Schur 乘子"
+  },
+  "cardTitle": { "en": "Schur Multipliers of Finite p-Groups (Kourovka 15.30)", "zh": "有限 p 群的 Schur 乘子（Kourovka 15.30）" },
+  "authors": ["Sen Cao"],
+  "date": "2026-11-30",
+  "field": { "en": "Group theory", "zh": "群论" },
+  "summary": {
+    "en": "A constructive solution proposed for Kourovka Notebook Problem 15.30, covering every prime, including 2.",
+    "zh": "为《库罗夫卡问题集》问题 15.30 给出构造性解答，覆盖所有素数，包括 p = 2。"
+  },
+  "abstract": {
+    "en": "This preprint gives a constructive affirmative answer to Kourovka Notebook Problem 15.30. For each finite abelian p-group A, it constructs a two-generator nonabelian metabelian finite p-group whose Schur multiplier is isomorphic to A. The construction applies uniformly to all primes, including p = 2. Independent mathematical verification remains pending.",
+    "zh": "这篇预印本为《库罗夫卡问题集》问题 15.30 给出构造性的肯定解。对任意有限阿贝尔 p 群 A，稿件构造了一个二生成的非阿贝尔亚阿贝尔有限 p 群，使其 Schur 乘子同构于 A。该构造统一覆盖所有素数，包括 p = 2。独立数学核验仍待完成。"
+  },
+  "keywords": ["Kourovka Notebook", "Problem 15.30", "Schur multiplier", "finite p-groups", "metabelian groups", "Berkovich"],
+  "links": { "Hexagon": "https://hexagonmath.org/2611.01375v1" },
+  "cover": "kourovka-15-30.webp",
+  "coverRatio": 1.6
+}

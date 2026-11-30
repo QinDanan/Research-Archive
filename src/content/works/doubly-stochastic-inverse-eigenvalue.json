@@ -1,0 +1,25 @@
+{
+  "slug": "doubly-stochastic-inverse-eigenvalue",
+  "title": {
+    "en": "The Real and the Symmetric Doubly Stochastic Inverse Eigenvalue Problems Are Different for All n ≥ 4",
+    "zh": "实双随机与对称双随机矩阵的逆特征值问题在所有 n ≥ 4 时均不等价"
+  },
+  "cardTitle": { "en": "Doubly Stochastic Spectra With and Without Symmetry", "zh": "双随机矩阵的实谱与对称性" },
+  "authors": ["Sen Cao"],
+  "date": "2026-11-27",
+  "field": { "en": "Inverse eigenvalue problems", "zh": "逆特征值问题" },
+  "discipline": { "en": "Matrix analysis", "zh": "矩阵分析" },
+  "summary": {
+    "en": "A dimension-by-dimension answer to Mourad’s question: symmetry restricts the real spectra of doubly stochastic matrices in every dimension n ≥ 4.",
+    "zh": "逐维回答 Mourad 的问题：从四阶起，要求双随机矩阵对称会排除一部分原本可实现的实谱。"
+  },
+  "abstract": {
+    "en": "This manuscript answers Mourad’s question about the real and symmetric doubly stochastic inverse eigenvalue problems. The two sets of realizable real spectra coincide exactly in dimensions at most three. An explicit rational 4 × 4 matrix and a trace-cube obstruction yield separation in every even dimension at least four. A rational 5 × 5 example and a necessary condition for symmetric nonnegative spectra give the remaining dimensions and a stronger separation for n = 5 and n ≥ 7.",
+    "zh": "本文回答 Mourad 提出的双随机矩阵逆特征值问题，证明一般双随机矩阵与对称双随机矩阵可实现的实谱集合恰在前三阶相同。通过一个显式四阶有理矩阵与三次幂迹不等式，得到所有偶数阶 n ≥ 4 的分离。再利用五阶有理反例和对称非负矩阵谱的必要条件处理其余维数，并在 n = 5 和 n ≥ 7 时给出更强的分离。"
+  },
+  "keywords": ["doubly stochastic matrices", "real spectra", "RDIEP", "SDIEP", "Mourad"],
+  "submittedTo": "arXiv",
+  "links": {},
+  "cover": "doubly-stochastic.webp",
+  "coverRatio": 1.55
+}

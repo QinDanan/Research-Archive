@@ -26,7 +26,7 @@ const schema = work ? {
   headline: work.title[language],
   abstract: work.abstract[language],
   inLanguage: languageTag(language),
-  datePublished: work.date,
+  ...(work.submittedTo ? { dateCreated: work.date } : { datePublished: work.date }),
   author: work.authors.map((name) => ({ '@type': 'Person', name })),
   image: absoluteUrl(coverPath(work), site),
   keywords: work.keywords,
@@ -63,7 +63,7 @@ const schema = work ? {
     {work && language === 'en' && <>
       <meta name="citation_title" content={work.title.en} />
       {work.authors.map((author) => <meta name="citation_author" content={author} />)}
-      <meta name="citation_publication_date" content={work.date.replaceAll('-', '/')} />
+      {!work.submittedTo && <meta name="citation_publication_date" content={work.date.replaceAll('-', '/')} />}
       {work.doi && <meta name="citation_doi" content={work.doi} />}
       {localPdf && <meta name="citation_pdf_url" content={localPdf} />}
     </>}
