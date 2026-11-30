@@ -1,0 +1,30 @@
+{
+  "slug": "kitaev-sie-sim",
+  "title": {
+    "en": "Exact Pointwise-Sharp Small Incremental Mixing, Universal Violation of 2‖H‖ ln d, and an Equal-Dimension Bound for Kitaev’s Entangling Rate",
+    "zh": "小增量混合的逐点最优界、对 2‖H‖ ln d 上界的普遍反例与 Kitaev 纠缠速率的等维上界"
+  },
+  "cardTitle": {
+    "en": "Small Incremental Mixing and Kitaev’s Entangling Rate",
+    "zh": "小增量混合与 Kitaev 纠缠速率"
+  },
+  "authors": ["Sen Cao"],
+  "date": "2026-11-30",
+  "field": { "en": "Quantum information theory", "zh": "量子信息理论" },
+  "summary": {
+    "en": "A sharp bound for small incremental mixing, counterexamples to the proposed entangling-rate bound in every dimension d ≥ 2, and an improved upper bound for equal-dimensional qubit systems.",
+    "zh": "给出小增量混合的精确最优界，在每个 d ≥ 2 的维度构造纠缠速率上界的反例，并改进两侧均为量子比特时的上界。"
+  },
+  "abstract": {
+    "en": "This preprint derives the exact small incremental mixing bound as a function of the mixing probability. The bound lies strictly below the binary entropy for every probability in (0, 1) and is attained by a pair of pure states in dimension two. An isotropic SWAP construction exceeds the proposed universal entangling-rate bound 2‖H‖ ln d for every integer d ≥ 2. The normalized maximal entangling rate tends to 2 as d tends to infinity.\n\nFor general bipartite systems, the candidate values of the smaller local dimension that can attain the optimal universal constant are reduced to d ∈ {2, 3, 4}. For equal-dimensional qubit systems, an interval-arithmetic certificate gives an upper bound of 2.852381 on the maximal entangling rate divided by ln 2, for Hamiltonians with operator norm at most one.",
+    "zh": "这篇预印本求得小增量混合随混合概率变化的精确最优界。对任意 0 与 1 之间的混合概率，该界严格低于二元熵，且由二维空间中的一对纯态达到。论文利用各向同性 SWAP 构造，证明对每个整数 d ≥ 2，均存在纠缠速率超过所提普适上界 2‖H‖ ln d 的情形。最大纠缠速率除以 ln d 后，在维数趋于无穷时收敛到 2。\n\n对一般二分系统，论文将可能达到最优普适常数的较小局部维数缩小至 d ∈ {2, 3, 4}。对两侧均为量子比特的系统，在哈密顿量算子范数不超过 1 时，论文用区间算术证书给出最大纠缠速率除以 ln 2 后的上界 2.852381。"
+  },
+  "keywords": ["small incremental mixing", "small incremental entangling", "Kitaev", "SWAP Hamiltonian", "interval arithmetic", "小增量纠缠", "纠缠生成速率"],
+  "doi": "10.5281/zenodo.24681911",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24681911",
+    "GitHub": "https://github.com/QinDanan/kitaev-sie-sim"
+  },
+  "cover": "kitaev-sie-sim.webp",
+  "coverRatio": 1.4
+}
