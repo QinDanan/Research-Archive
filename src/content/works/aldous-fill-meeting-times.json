@@ -1,0 +1,39 @@
+{
+  "slug": "aldous-fill-meeting-times",
+  "title": {
+    "en": "Disproof of Aldous-Fill Open Problem 14.8 on Tightness of the Harmonic-Mean Bound for Markov Chain Meeting Times",
+    "zh": "Aldous–Fill 开放问题 14.8：马尔可夫链相遇时间调和平均界的反例"
+  },
+  "cardTitle": {
+    "en": "Aldous–Fill Problem 14.8",
+    "zh": "Aldous–Fill 问题 14.8"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-04",
+  "field": {
+    "en": "Probability theory",
+    "zh": "概率论"
+  },
+  "summary": {
+    "en": "Spider-tree examples address whether the harmonic-mean meeting-time bound is tight up to a universal constant.",
+    "zh": "利用蜘蛛树例子研究相遇时间调和平均界是否具有普适常数意义下的锐性。"
+  },
+  "abstract": {
+    "en": "The manuscript addresses Open Problem 14.8 of Aldous and Fill’s Reversible Markov Chains and Random Walks on Graphs. It presents a family of unweighted spider trees for unit-rate continuous-time simple random walks in which the harmonic-mean bound cannot be controlled by an absolute constant times the maximum expected meeting time. The result concerns the tightness question rather than all meeting-time bounds.",
+    "zh": "本文讨论 Aldous 与 Fill 的《可逆马尔可夫链与图上的随机游走》中开放问题 14.8。文中给出一族无权蜘蛛树上的单位速率连续时间简单随机游走，使调和平均界无法由最大期望相遇时间乘以普适常数控制。结论针对该界的锐性问题，而非否定所有相遇时间界。"
+  },
+  "keywords": [
+    "Markov chains",
+    "random walks",
+    "meeting time",
+    "spider trees"
+  ],
+  "doi": "10.5281/zenodo.24821986",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24821986"
+  },
+  "cover": "aldous-fill-meeting-times.svg",
+  "coverRatio": 1.6
+}

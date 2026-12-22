@@ -1,0 +1,45 @@
+{
+  "slug": "l1-total-influence-conjecture",
+  "title": {
+    "en": "Disproof of the L1 Total Influence Conjecture Inf⁽¹⁾[f] ≤ deg(f) via Subcube-Packing Lifting and Nonlinear Composition",
+    "zh": "L1 总影响猜想的反例：子立方体提升与非线性复合"
+  },
+  "cardTitle": {
+    "en": "L1 Total Influence Conjecture",
+    "zh": "L1 总影响猜想"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-08",
+  "field": {
+    "en": "Analysis of Boolean functions",
+    "zh": "布尔函数分析"
+  },
+  "discipline": {
+    "en": "Mathematics",
+    "zh": "数学"
+  },
+  "summary": {
+    "en": "Bounded Boolean polynomials exceeding the degree bound for L1 total influence.",
+    "zh": "构造总影响超过次数的有界布尔多项式。"
+  },
+  "abstract": {
+    "en": "The preprint exhibits two bounded multilinear quadratic polynomials with L1 total influences 25/12 and 9/4. A subcube-packing construction yields homogeneous degree-d examples with influence d + 1/4 for every d ≥ 2. Nonlinear composition gives a degree-four example with influence 18873/4096 and an asymptotic lower-bound slope of at least 18873/16384. The results concern the constant-one bound, not the existence of a general absolute constant C in a bound Cd.",
+    "zh": "本文给出两个有界多重线性二次多项式，其 L1 总影响分别为 25/12 和 9/4。通过子立方体打包构造，得到每个 d ≥ 2 的齐次 d 次多项式，总影响为 d + 1/4。非线性复合进一步给出总影响为 18873/4096 的四次例子及至少 18873/16384 的渐近下界斜率。结论针对常数为 1 的界，并不排除形如 Cd 的一般上界。"
+  },
+  "keywords": [
+    "Boolean functions",
+    "total influence",
+    "multilinear polynomials",
+    "subcube packing"
+  ],
+  "doi": "10.5281/zenodo.24967047",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/l1-total-influence-conjecture/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24967047",
+    "GitHub": "https://github.com/QinDanan/l1-total-influence-conjecture"
+  },
+  "cover": "l1-total-influence-conjecture.svg",
+  "coverRatio": 1.6
+}

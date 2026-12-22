@@ -1,0 +1,41 @@
+{
+  "slug": "hespanha-dwell-time-l2-gain",
+  "title": {
+    "en": "Continuity, Non-Convexity, and Non-Smoothness of the Dwell-Time L2-Induced Gain for Switched Linear Systems",
+    "zh": "切换线性系统驻留时间 L2 诱导增益的连续性、非凸性与非光滑性"
+  },
+  "cardTitle": {
+    "en": "Dwell-Time L2-Induced Gain",
+    "zh": "驻留时间 L2 诱导增益"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-03",
+  "field": {
+    "en": "Control theory",
+    "zh": "控制理论"
+  },
+  "summary": {
+    "en": "Continuity results and explicit nonconvex, discontinuous and nonsmooth gain examples for Hespanha’s question.",
+    "zh": "针对 Hespanha 的问题给出连续性结论及非凸、不连续和非光滑的增益例子。"
+  },
+  "abstract": {
+    "en": "The preprint investigates Question 3 of Hespanha’s Problem 4.1 (2004). It establishes local Lipschitz continuity above the infimal stabilizing dwell time and continuity under stated uniform observability conditions. Explicit low-dimensional switched systems demonstrate discontinuity without uniform observability and nonconvexity even under uniform observability; a direct-sum construction exhibits nondifferentiable gain behavior. The hypotheses and the precise scope of the examples are given in the paper.",
+    "zh": "本文研究 Hespanha（2004）问题 4.1 的第三问。文中给出在最小稳定驻留时间以上的局部 Lipschitz 连续性以及指定一致可观性条件下的连续性。显式低维系统展示缺少一致可观性时的不连续，以及一致可观情形下的非凸性；直和构造展示不可微的增益行为。各结论的具体假设及例子范围见正文。"
+  },
+  "keywords": [
+    "switched systems",
+    "dwell time",
+    "L2 gain",
+    "uniform observability"
+  ],
+  "doi": "10.5281/zenodo.24816076",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/hespanha-dwell-time-l2-gain/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24816076",
+    "GitHub": "https://github.com/QinDanan/hespanha-dwell-time-l2-gain"
+  },
+  "cover": "hespanha-dwell-time-l2-gain.svg",
+  "coverRatio": 1.6
+}

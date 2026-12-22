@@ -1,0 +1,45 @@
+{
+  "slug": "nishimori-griffiths-lee-yang-zeros",
+  "title": {
+    "en": "Disproof of the Nishimori–Griffiths Conjecture on Monotonicity of Principal Lee–Yang Zeros and a Universal Low-Temperature Min-Cut Spectral Law",
+    "zh": "Nishimori–Griffiths 主 Lee–Yang 零点单调性猜想与低温最小割谱律"
+  },
+  "cardTitle": {
+    "en": "Nishimori–Griffiths and Lee–Yang Zeros",
+    "zh": "Nishimori–Griffiths 与 Lee–Yang 零点"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-08",
+  "field": {
+    "en": "Statistical mechanics",
+    "zh": "统计力学"
+  },
+  "discipline": {
+    "en": "Mathematical physics",
+    "zh": "数学物理"
+  },
+  "summary": {
+    "en": "Six-vertex examples and a low-temperature expansion for principal Lee–Yang zeros on finite graphs.",
+    "zh": "有限图上的六点例子与主 Lee–Yang 零点的低温展开。"
+  },
+  "abstract": {
+    "en": "The preprint studies Nishimori and Griffiths’s Conjecture 2 for the uniform ferromagnetic Ising model. It gives six-vertex dumbbell and spider-tree examples, checks the connected graphs with at most five vertices, and relates the leading low-temperature correction to minimum edge cuts. Further constructions concern regular, bipartite and vertex-transitive graph families. The scope is principal zeros on finite connected graphs; nonmonotonicity of a higher zero does not imply the same for the first zero.",
+    "zh": "本文研究均匀铁磁 Ising 模型中 Nishimori 与 Griffiths 的猜想 2，给出六点哑铃图和蜘蛛树例子，验证至多五个顶点的连通图，并将低温主阶修正项与最小边割联系起来。进一步构造涉及正则、二分正则和点传递图族。结论限于有限连通图的主零点；较高零点的非单调性不意味着首个零点同样非单调。"
+  },
+  "keywords": [
+    "Ising model",
+    "Lee–Yang zeros",
+    "minimum cuts",
+    "low-temperature expansion"
+  ],
+  "doi": "10.5281/zenodo.24964678",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/nishimori-griffiths-lee-yang-zeros/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24964678",
+    "GitHub": "https://github.com/QinDanan/nishimori-griffiths-lee-yang-zeros"
+  },
+  "cover": "nishimori-griffiths-lee-yang-zeros.svg",
+  "coverRatio": 1.6
+}

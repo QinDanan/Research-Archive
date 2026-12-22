@@ -1,0 +1,45 @@
+{
+  "slug": "adversarial-matching-ocrs-upper-bound",
+  "title": {
+    "en": "Breaking the (3 − √5)/2 Independence Benchmark for Adversarial-Order Matching Polytope OCRS",
+    "zh": "对抗顺序匹配多面体 OCRS 的 (3 − √5)/2 基准上界反例"
+  },
+  "cardTitle": {
+    "en": "Adversarial Matching OCRS Upper Bounds",
+    "zh": "对抗顺序在线匹配上界"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-08",
+  "field": {
+    "en": "Online algorithms",
+    "zh": "在线算法"
+  },
+  "discipline": {
+    "en": "Theoretical computer science",
+    "zh": "理论计算机科学"
+  },
+  "summary": {
+    "en": "Explicit general graphs give upper bounds below the bipartite matching selectability benchmark.",
+    "zh": "显式一般图给出低于二分图匹配可选性基准的上界。"
+  },
+  "abstract": {
+    "en": "The preprint constructs edge-activation vectors inside Edmonds’ matching polytope and uses a finite-size Bellman argument for adversarial-order online contention resolution. The 244-vertex and 404-vertex instances yield selectability upper bounds of 0.381964643578 and 0.381823127070, with an asymptotic bound of 0.381653339546. These bounds are below (3 − √5)/2; the optimal general-graph constant is not determined.",
+    "zh": "文中构造属于 Edmonds 匹配多面体的边激活向量，通过有限规模 Bellman 论证研究对抗到达顺序下的在线冲突消解。244 点和 404 点实例的可选性上界分别为 0.381964643578 和 0.381823127070，渐近上界为 0.381653339546，均低于 (3 − √5)/2。一般图的最优常数尚未确定。"
+  },
+  "keywords": [
+    "online contention resolution",
+    "matching polytope",
+    "selectability",
+    "Bellman"
+  ],
+  "doi": "10.5281/zenodo.24969813",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/adversarial-matching-ocrs-upper-bound/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24969813",
+    "GitHub": "https://github.com/QinDanan/adversarial-matching-ocrs-upper-bound"
+  },
+  "cover": "adversarial-matching-ocrs-upper-bound.svg",
+  "coverRatio": 1.6
+}

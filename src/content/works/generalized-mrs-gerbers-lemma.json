@@ -1,0 +1,41 @@
+{
+  "slug": "generalized-mrs-gerbers-lemma",
+  "title": {
+    "en": "Disproof of the Generalized Mrs. Gerber’s Lemma Conjecture on Finite Abelian Groups",
+    "zh": "有限阿贝尔群上的广义 Mrs. Gerber 引理猜想反例"
+  },
+  "cardTitle": {
+    "en": "Generalized Mrs. Gerber’s Lemma",
+    "zh": "广义 Mrs. Gerber 引理"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-01",
+  "field": {
+    "en": "Information theory",
+    "zh": "信息论"
+  },
+  "summary": {
+    "en": "The minimum sum-entropy function is nonconvex on the cyclic group of order three across all interior fixed entropies.",
+    "zh": "在三阶循环群的全部内部固定熵取值上，最小和熵函数不具有凸性。"
+  },
+  "abstract": {
+    "en": "The preprint studies the minimum entropy of the sum of independent variables with prescribed Shannon entropies on finite abelian groups. It derives an endpoint derivative expression using Fourier coefficients, gives a three-point counterexample, and establishes nonconvexity for every interior fixed entropy on the cyclic group of order three. It further treats a high-entropy interval in odd-order groups divisible by three. The focus is the explicit failure ranges for the convexity property.",
+    "zh": "本文研究有限阿贝尔群上具有指定香农熵的独立随机变量相加时的最小熵。利用 Fourier 系数推导端点导数表达式，给出三点反例，并证明三阶循环群在每个内部固定熵取值上均存在非凸性。论文还讨论阶数为奇数且能被 3 整除的群上的高熵区间，重点刻画凸性失效的明确范围。"
+  },
+  "keywords": [
+    "entropy",
+    "Mrs. Gerber’s lemma",
+    "finite abelian groups",
+    "Fourier coefficients"
+  ],
+  "doi": "10.5281/zenodo.24721332",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/generalized-mrs-gerbers-lemma/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24721332",
+    "GitHub": "https://github.com/QinDanan/generalized-mrs-gerbers-lemma"
+  },
+  "cover": "generalized-mrs-gerbers-lemma.svg",
+  "coverRatio": 1.6
+}

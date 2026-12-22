@@ -1,0 +1,37 @@
+{
+  "slug": "affine-banach-mazur-diameter-3d",
+  "title": {
+    "en": "The Affine Banach–Mazur Diameter of Three-Dimensional Convex Bodies Strictly Exceeds 3",
+    "zh": "三维凸体的仿射 Banach–Mazur 直径严格大于 3"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-08",
+  "field": {
+    "en": "Convex geometry",
+    "zh": "凸几何"
+  },
+  "summary": {
+    "en": "A smooth perturbation of the Euclidean ball yields a distance from a tetrahedron strictly exceeding 3.",
+    "zh": "对欧氏球作光滑扰动，得到与四面体的仿射距离严格大于 3 的凸体。"
+  },
+  "abstract": {
+    "en": "For the smooth convex body with support function hε(u) = 1 + εP₅(u₃), the preprint derives dBM(T₃,Lε) = 3 + (49/192)ε² + O(|ε|³) as ε tends to zero. The positive quadratic term gives a strict lower bound on the three-dimensional affine Banach–Mazur diameter, addressing the three-dimensional case of Lassak and Szarek's Problem 8(i). The exact diameter and higher-dimensional cases are not determined.",
+    "zh": "论文对支撑函数 hε(u) = 1 + εP₅(u₃) 定义的光滑凸体推导其与四面体的仿射 Banach–Mazur 距离展开式：dBM(T₃,Lε) = 3 + (49/192)ε² + O(|ε|³)。正的二次项给出三维仿射直径严格大于 3 的下界，回答 Lassak 与 Szarek 的问题 8(i) 的三维情形。精确直径与更高维情形仍未确定。"
+  },
+  "keywords": [
+    "Banach–Mazur distance",
+    "convex bodies",
+    "support functions",
+    "tetrahedron"
+  ],
+  "doi": "10.5281/zenodo.24968253",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/affine-banach-mazur-diameter-3d/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24968253",
+    "GitHub": "https://github.com/QinDanan/affine-banach-mazur-diameter-3d"
+  },
+  "cover": "affine-banach-mazur-diameter-3d.svg",
+  "coverRatio": 1.6
+}

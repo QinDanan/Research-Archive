@@ -1,0 +1,41 @@
+{
+  "slug": "zhang-guo-feedback-capability",
+  "title": {
+    "en": "Disproof of the Sharpness of the Zhang–Guo (2002) / ICM 2002 Feedback Capability Bound for All Orders p ≥ 3",
+    "zh": "Zhang–Guo（2002）/ ICM 2002 高阶反馈能力界的非锐性"
+  },
+  "cardTitle": {
+    "en": "Zhang–Guo Feedback Capability Bound",
+    "zh": "Zhang–Guo 反馈能力界"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-03",
+  "field": {
+    "en": "Control theory",
+    "zh": "控制理论"
+  },
+  "summary": {
+    "en": "For orders p ≥ 3, the manuscript constructs a positive gap below the Zhang–Guo impossibility bound.",
+    "zh": "对 p ≥ 3 的系统，构造严格低于 Zhang–Guo 不可能界的失稳阈值。"
+  },
+  "abstract": {
+    "en": "The preprint studies global causal feedback stabilization of uncertain nonlinear discrete-time systems with Lipschitz dynamics. For each integer order p ≥ 3, a geometric feasible-interval argument and a telescoping-weight adversarial construction yield a positive gap below the Zhang–Guo bound at which stabilization is still impossible, even without disturbances. The exact threshold and the order-two case remain open.",
+    "zh": "本文研究满足 Lipschitz 条件的不确定非线性离散系统的全局因果反馈镇定。对每个整数阶数 p ≥ 3，利用可行区间几何论证与伸缩权重构造，给出低于 Zhang–Guo 界的正间隙，并在无干扰情况下仍证明镇定不可能。精确阈值及二阶情形仍是开放问题。"
+  },
+  "keywords": [
+    "nonlinear control",
+    "feedback stabilization",
+    "Lipschitz systems",
+    "ICM 2002"
+  ],
+  "doi": "10.5281/zenodo.24771605",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/zhang-guo-feedback-capability/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24771605",
+    "GitHub": "https://github.com/QinDanan/zhang-guo-feedback-capability"
+  },
+  "cover": "zhang-guo-feedback-capability.svg",
+  "coverRatio": 1.6
+}

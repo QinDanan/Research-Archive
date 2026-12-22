@@ -1,0 +1,41 @@
+{
+  "slug": "determinantal-stability-principal-minor-fibers",
+  "title": {
+    "en": "Determinantal Stability Order, Principal-Minor Fibers, and Disproof of Borcea–Brändén–Liggett Question 4.1",
+    "zh": "行列式稳定性序、主子式纤维与 Borcea–Brändén–Liggett 问题 4.1 的反例"
+  },
+  "cardTitle": {
+    "en": "Determinantal Stability and Principal-Minor Fibers",
+    "zh": "行列式稳定性与主子式纤维"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-08",
+  "field": {
+    "en": "Matrix analysis",
+    "zh": "矩阵分析"
+  },
+  "summary": {
+    "en": "Examples distinguish determinantal stability order from Loewner order, even within full principal-minor fibers.",
+    "zh": "构造行列式稳定性序与 Loewner 序分离的反例，并考虑完整主子式纤维。"
+  },
+  "abstract": {
+    "en": "This manuscript addresses Question 4.1 of Borcea, Brändén and Liggett (2009). The literal implication from determinantal stability order to Loewner order fails already in dimension two under diagonal unitary conjugation. For the fiber-invariant variant, the paper establishes equivalence in dimension two and constructs examples in every dimension n ≥ 4 with ordered generating polynomials but no ordered Hermitian representatives having the same principal minors. A real-symmetric dimension-three obstruction admits a complex witness; the general complex dimension-three variant remains open.",
+    "zh": "本文讨论 Borcea、Brändén 与 Liggett（2009）的问题 4.1。对角酉共轭使字面上的行列式稳定性序到 Loewner 序的蕴含在二维即失效。对纤维不变的版本，文中证明二维等价，并在每个 n ≥ 4 的维数构造生成多项式有序、但相同主子式的任意厄米代表均无法满足相应序关系的反例。三维实对称阻碍存在复厄米见证，三维复厄米的一般问题仍未解决。"
+  },
+  "keywords": [
+    "strongly Rayleigh",
+    "Loewner order",
+    "principal minors",
+    "determinants"
+  ],
+  "doi": "10.5281/zenodo.24966028",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/determinantal-stability-principal-minor-fibers/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/24966028",
+    "GitHub": "https://github.com/QinDanan/determinantal-stability-principal-minor-fibers"
+  },
+  "cover": "determinantal-stability-principal-minor-fibers.svg",
+  "coverRatio": 1.6
+}
