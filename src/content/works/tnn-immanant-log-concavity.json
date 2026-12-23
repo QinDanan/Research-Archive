@@ -1,0 +1,48 @@
+{
+  "slug": "tnn-immanant-log-concavity",
+  "title": {
+    "en": "Real-Rootedness of Mixed Principal-Minor Polynomials and Immanant Log-Concavity for Totally Nonnegative Matrices",
+    "zh": "全非负矩阵混合主子式多项式的全实根性与 Immanant 对数凹性"
+  },
+  "cardTitle": {
+    "en": "Immanant Log-Concavity for Totally Nonnegative Matrices",
+    "zh": "全非负矩阵 Immanant 对数凹性"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-23",
+  "field": {
+    "en": "Matrix analysis",
+    "zh": "矩阵分析"
+  },
+  "discipline": {
+    "en": "Matrix analysis",
+    "zh": "矩阵分析"
+  },
+  "summary": {
+    "en": "A two-matrix real-rootedness theorem yields normalized immanant log-concavity for totally nonnegative matrices.",
+    "zh": "双矩阵混合主子式多项式的全实根定理推出全非负矩阵的归一化 Immanant 对数凹性。"
+  },
+  "abstract": {
+    "en": "For two totally nonnegative matrices A and B of equal order, this preprint proves that the mixed principal-minor polynomial either vanishes identically or has only real nonpositive roots. When both matrices are strictly totally positive, its roots are distinct and strictly negative. Taking B = A and applying Newton’s inequalities establishes the Borcea–Brändén analogue of log-concavity for normalized induced sign-character immanants. The paper also gives explicit obstructions to coefficientwise nonnegative expansions at order four and to Lorentzianity and real stability of the multivariate determinant at order three. The proof uses planar networks, Jacobi complementary minors, Walsh–Hadamard Parseval positivity, and Schur-complement root interlacing. An exact-arithmetic verification script and certificate accompany the manuscript.",
+    "zh": "本文证明，对任意两个同阶全非负矩阵 A 与 B，其混合主子式多项式或者恒为零，或者全部根为非正实数；当两矩阵均为严格全正矩阵时，所有根为互异的负实数。令 B = A 并应用 Newton 不等式，即得到 Borcea–Brändén 对数凹性不等式在全非负矩阵归一化诱导符号特征 Immanant 上的对应结论。文中进一步给出四阶逐系数非负展开失效以及三阶多变量行列式不满足 Lorentzian 性与实稳定性的显式见证。证明基于平面网络、Jacobi 补子式、Walsh–Hadamard Parseval 正性及 Schur 补根交错。论文附有精确算术核验程序及证书。"
+  },
+  "keywords": [
+    "totally nonnegative matrices",
+    "totally positive matrices",
+    "immanants",
+    "log-concavity",
+    "mixed principal minors",
+    "real-rooted polynomials",
+    "Schur complements"
+  ],
+  "doi": "10.5281/zenodo.25550394",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/tnn-immanant-log-concavity/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/25550394",
+    "GitHub": "https://github.com/QinDanan/tnn-immanant-log-concavity"
+  },
+  "cover": "tnn-immanant-log-concavity.svg",
+  "coverRatio": 1.6
+}
