@@ -1,0 +1,48 @@
+{
+  "slug": "entanglement-quantum-chromatic-separation",
+  "title": {
+    "en": "Strict Separation of Entanglement-Assisted and Quantum Chromatic Numbers",
+    "zh": "纠缠辅助色数与量子色数的严格分离"
+  },
+  "cardTitle": {
+    "en": "Entanglement-Assisted and Quantum Chromatic Numbers",
+    "zh": "纠缠辅助色数与量子色数"
+  },
+  "authors": [
+    "Sen Cao"
+  ],
+  "date": "2026-12-23",
+  "field": {
+    "en": "Quantum information theory",
+    "zh": "量子信息理论"
+  },
+  "discipline": {
+    "en": "Quantum information theory",
+    "zh": "量子信息理论"
+  },
+  "summary": {
+    "en": "An explicit 515-vertex graph needs four entanglement-assisted communication symbols but five quantum colors.",
+    "zh": "构造一个 515 顶点图，纠缠辅助零误差通信只需四个符号，而量子着色需要五色。"
+  },
+  "abstract": {
+    "en": "For every integer k ≥ 4, this preprint constructs a finite simple graph on 511 + k vertices for which the clique number and entanglement-assisted chromatic number are k, while the quantum commuting, quantum approximate, finite-dimensional quantum and classical chromatic numbers equal k + 1. The k = 4 instance has 515 vertices and 2,141 edges. An optimal four-dimensional protocol uses two Bell pairs, with a non-projective measurement at one vertex. The paper also derives undecidability under an explicit optimal protocol certificate and the absence of a computable upper bound on the required coloring dimension. The finite certificate and verification scripts accompany the manuscript.",
+    "zh": "本文对每个整数 k ≥ 4 构造一个含 511 + k 个顶点的有限简单图，其团数与纠缠辅助色数等于 k，而对易量子色数、近似量子色数、有限维量子色数及经典色数均等于 k + 1。k = 4 的实例含 515 个顶点与 2,141 条边；最优四维通信协议使用两个 Bell 对，其中一个顶点的测量并非投影测量。文中进一步给出具有显式最优协议证书时的不可判定性以及着色所需维数不存在可计算上界的结论。论文附有有限实例证书及核验程序。"
+  },
+  "keywords": [
+    "entanglement-assisted chromatic number",
+    "quantum chromatic number",
+    "zero-error source coding",
+    "non-projective POVM",
+    "Mermin-Peres magic square",
+    "commuting-operator strategies",
+    "undecidability"
+  ],
+  "doi": "10.5281/zenodo.25550050",
+  "pdf": "https://raw.githubusercontent.com/QinDanan/entanglement-quantum-chromatic-separation/main/paper/paper.pdf",
+  "links": {
+    "Zenodo": "https://zenodo.org/records/25550050",
+    "GitHub": "https://github.com/QinDanan/entanglement-quantum-chromatic-separation"
+  },
+  "cover": "entanglement-quantum-chromatic-separation.svg",
+  "coverRatio": 1.6
+}
